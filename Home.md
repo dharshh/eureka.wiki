@@ -30,8 +30,8 @@ DATABASES = {
 
 **End Points:**
 
-http://127.0.0.1:8000/api/providers/2 - GET
-http://127.0.0.1:8000/api/create_provider/ - POST
+* http://127.0.0.1:8000/api/providers/2 - GET
+* http://127.0.0.1:8000/api/create_provider/ - POST
 
 payload:
 
