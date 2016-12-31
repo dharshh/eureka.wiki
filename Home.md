@@ -1,5 +1,7 @@
 Welcome to the eureka wiki!
 
+Test project for learning web app development
+
 * Set up mysql
 * Create eureka_db and set the user name and pwd as root and root
 * pip install virtualenv
