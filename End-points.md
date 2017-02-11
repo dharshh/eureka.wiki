@@ -20,4 +20,4 @@ Pass city_id, locality_id, category_id, subcategory_id in the query params to ge
 
 5) http://127.0.0.1:8000/api/category/?query=fas - GET
 
-To get published category in the automcomplete
+To get published category in the autocomplete
